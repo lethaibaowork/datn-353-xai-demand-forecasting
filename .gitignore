@@ -1,0 +1,25 @@
+# Môi trường ảo Python & Node
+.venv/
+venv/
+ENV/
+node_modules/
+
+# Cache & tệp tạm khi chạy kiểm thử / huấn luyện lại trên Web
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+backend/.retrain_runs/
+*.log
+.DS_Store
+Thumbs.db
+
+# Dữ liệu thô M5 dung lượng lớn (>300 MB) & bản CSV phẳng 33 MB
+# (Đã giữ sẵn bản nén nhanh m5_panel_131k.parquet 290 KB, m5_calendar.csv, sku_catalog.json & retail_forecast.duckdb)
+data/raw_m5/
+data/m5_panel_131k.csv
+
+# Biến môi trường cục bộ & tệp nén đóng gói (nếu có)
+.env
+.env.local
+*.zip

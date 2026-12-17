@@ -1,0 +1,1695 @@
+{
+  "global_importance": [
+    {
+      "feature": "lag_7",
+      "label_vi": "Doanh số 7 ngày trước mốc dự báo",
+      "group": "Lịch sử tiêu thụ",
+      "mean_abs_shap": 0.007233802077130508
+    },
+    {
+      "feature": "lag_14",
+      "label_vi": "Doanh số 14 ngày trước mốc dự báo",
+      "group": "Lịch sử tiêu thụ",
+      "mean_abs_shap": 0.007797077377882935
+    },
+    {
+      "feature": "lag_21",
+      "label_vi": "Doanh số 21 ngày trước mốc dự báo",
+      "group": "Lịch sử tiêu thụ",
+      "mean_abs_shap": 0.006105389150617665
+    },
+    {
+      "feature": "lag_28",
+      "label_vi": "Doanh số 28 ngày trước mốc dự báo",
+      "group": "Lịch sử tiêu thụ",
+      "mean_abs_shap": 0.0035943081860566085
+    },
+    {
+      "feature": "rolling_mean_7",
+      "label_vi": "Doanh số trung bình 7 ngày đã biết",
+      "group": "Lịch sử tiêu thụ",
+      "mean_abs_shap": 0.17769227170542184
+    },
+    {
+      "feature": "rolling_mean_14",
+      "label_vi": "Doanh số trung bình 14 ngày đã biết",
+      "group": "Lịch sử tiêu thụ",
+      "mean_abs_shap": 0.18035427498554235
+    },
+    {
+      "feature": "rolling_mean_28",
+      "label_vi": "Doanh số trung bình 28 ngày đã biết",
+      "group": "Lịch sử tiêu thụ",
+      "mean_abs_shap": 0.5395990228936869
+    },
+    {
+      "feature": "rolling_std_7",
+      "label_vi": "Độ biến động 7 ngày đã biết",
+      "group": "Lịch sử tiêu thụ",
+      "mean_abs_shap": 0.04839569249665678
+    },
+    {
+      "feature": "rolling_std_28",
+      "label_vi": "Độ biến động 28 ngày đã biết",
+      "group": "Lịch sử tiêu thụ",
+      "mean_abs_shap": 0.09156126024239276
+    },
+    {
+      "feature": "nonzero_rate_28",
+      "label_vi": "Tỷ lệ ngày có bán trong 28 ngày",
+      "group": "Lịch sử tiêu thụ",
+      "mean_abs_shap": 0.056258811921867304
+    },
+    {
+      "feature": "step",
+      "label_vi": "Số ngày từ mốc dự báo",
+      "group": "Tầm nhìn",
+      "mean_abs_shap": 0.03676758594326213
+    },
+    {
+      "feature": "wday",
+      "label_vi": "Thứ trong tuần của ngày cần dự báo",
+      "group": "Lịch",
+      "mean_abs_shap": 0.08832379001338979
+    },
+    {
+      "feature": "month",
+      "label_vi": "Tháng của ngày cần dự báo",
+      "group": "Lịch",
+      "mean_abs_shap": 0.018877914299393162
+    },
+    {
+      "feature": "is_weekend",
+      "label_vi": "Ngày cuối tuần",
+      "group": "Lịch",
+      "mean_abs_shap": 0.0002703294826902449
+    },
+    {
+      "feature": "week_sin",
+      "label_vi": "Chu kỳ tuần dạng sin",
+      "group": "Lịch",
+      "mean_abs_shap": 0.027881051596833833
+    },
+    {
+      "feature": "week_cos",
+      "label_vi": "Chu kỳ tuần dạng cos",
+      "group": "Lịch",
+      "mean_abs_shap": 0.0023763139573396434
+    },
+    {
+      "feature": "year_sin",
+      "label_vi": "Chu kỳ năm dạng sin",
+      "group": "Lịch",
+      "mean_abs_shap": 0.008922617717105577
+    },
+    {
+      "feature": "year_cos",
+      "label_vi": "Chu kỳ năm dạng cos",
+      "group": "Lịch",
+      "mean_abs_shap": 0.01806509142091444
+    },
+    {
+      "feature": "is_holiday_event",
+      "label_vi": "Ngày có sự kiện hoặc lễ",
+      "group": "Sự kiện",
+      "mean_abs_shap": 0.012330818988200817
+    },
+    {
+      "feature": "snap_state_day",
+      "label_vi": "Ngày trợ cấp SNAP tại bang",
+      "group": "Sự kiện",
+      "mean_abs_shap": 0.013221562580629209
+    },
+    {
+      "feature": "promo_snap_foods",
+      "label_vi": "SNAP áp dụng cho thực phẩm",
+      "group": "Sự kiện",
+      "mean_abs_shap": 0.010174790755608398
+    },
+    {
+      "feature": "sell_price",
+      "label_vi": "Giá bán đã biết tại mốc dự báo",
+      "group": "Giá",
+      "mean_abs_shap": 0.03839590806443055
+    },
+    {
+      "feature": "price_discount_pct",
+      "label_vi": "Tỷ lệ giảm giá đã biết",
+      "group": "Giá",
+      "mean_abs_shap": 0.007951370020294139
+    },
+    {
+      "feature": "is_price_markdown",
+      "label_vi": "Giá đã giảm tại mốc dự báo",
+      "group": "Giá",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature": "cat_code",
+      "label_vi": "Mã ngành hàng học trên tập huấn luyện",
+      "group": "Danh mục",
+      "mean_abs_shap": 0.004502248291303304
+    },
+    {
+      "feature": "store_code",
+      "label_vi": "Mã cửa hàng học trên tập huấn luyện",
+      "group": "Danh mục",
+      "mean_abs_shap": 0.02987031769124548
+    },
+    {
+      "feature": "regime_code",
+      "label_vi": "Nhóm nhu cầu học trên tập huấn luyện",
+      "group": "Danh mục",
+      "mean_abs_shap": 0.10963986879301403
+    }
+  ],
+  "beeswarm_samples": [
+    {
+      "feature": "lag_7",
+      "feature_value": 4.0,
+      "shap_value": -0.010377744048738551
+    },
+    {
+      "feature": "lag_14",
+      "feature_value": 2.0,
+      "shap_value": 0.00023339315170327606
+    },
+    {
+      "feature": "lag_21",
+      "feature_value": 1.0,
+      "shap_value": -0.001612933516220698
+    },
+    {
+      "feature": "lag_28",
+      "feature_value": 2.0,
+      "shap_value": 0.004397248212256192
+    },
+    {
+      "feature": "rolling_mean_7",
+      "feature_value": 2.5714285714285716,
+      "shap_value": 0.036630875875493484
+    },
+    {
+      "feature": "rolling_mean_14",
+      "feature_value": 2.4285714285714284,
+      "shap_value": -0.06302849364928237
+    },
+    {
+      "feature": "rolling_mean_28",
+      "feature_value": 2.107142857142857,
+      "shap_value": 0.13962800594883354
+    },
+    {
+      "feature": "rolling_std_7",
+      "feature_value": 1.2936264483053452,
+      "shap_value": 0.03345180017746329
+    },
+    {
+      "feature": "rolling_std_28",
+      "feature_value": 1.4227560205030063,
+      "shap_value": -0.020658295733971325
+    },
+    {
+      "feature": "nonzero_rate_28",
+      "feature_value": 0.8928571428571429,
+      "shap_value": -0.004864510539801039
+    },
+    {
+      "feature": "step",
+      "feature_value": 18.0,
+      "shap_value": 0.01083142887934678
+    },
+    {
+      "feature": "wday",
+      "feature_value": 4.0,
+      "shap_value": -0.07967015250721975
+    },
+    {
+      "feature": "month",
+      "feature_value": 11.0,
+      "shap_value": -0.0169731352151156
+    },
+    {
+      "feature": "is_weekend",
+      "feature_value": 0.0,
+      "shap_value": -0.00044331860387941457
+    },
+    {
+      "feature": "week_sin",
+      "feature_value": 0.43388373911755823,
+      "shap_value": -0.03151471005141118
+    },
+    {
+      "feature": "week_cos",
+      "feature_value": -0.900968867902419,
+      "shap_value": 0.00421741591887908
+    },
+    {
+      "feature": "year_sin",
+      "feature_value": -0.8035476485339116,
+      "shap_value": -0.003044168834832669
+    },
+    {
+      "feature": "year_cos",
+      "feature_value": 0.5952404359043674,
+      "shap_value": 0.002708386960380474
+    },
+    {
+      "feature": "is_holiday_event",
+      "feature_value": 0.0,
+      "shap_value": 0.007114048062759538
+    },
+    {
+      "feature": "snap_state_day",
+      "feature_value": 0.0,
+      "shap_value": -0.009657792324637255
+    },
+    {
+      "feature": "promo_snap_foods",
+      "feature_value": 0.0,
+      "shap_value": -0.004627407657269365
+    },
+    {
+      "feature": "sell_price",
+      "feature_value": 1.88,
+      "shap_value": 0.011527524993066193
+    },
+    {
+      "feature": "price_discount_pct",
+      "feature_value": 0.0,
+      "shap_value": -0.0007987427689120459
+    },
+    {
+      "feature": "is_price_markdown",
+      "feature_value": 0.0,
+      "shap_value": 0.0
+    },
+    {
+      "feature": "cat_code",
+      "feature_value": 3.0,
+      "shap_value": 0.0008013541437378995
+    },
+    {
+      "feature": "store_code",
+      "feature_value": 5.0,
+      "shap_value": 0.003109514668457255
+    },
+    {
+      "feature": "regime_code",
+      "feature_value": 4.0,
+      "shap_value": 0.10211511571097788
+    },
+    {
+      "feature": "lag_7",
+      "feature_value": 1.0,
+      "shap_value": 0.0017514688827647853
+    },
+    {
+      "feature": "lag_14",
+      "feature_value": 2.0,
+      "shap_value": 0.001970762828527709
+    },
+    {
+      "feature": "lag_21",
+      "feature_value": 0.0,
+      "shap_value": 0.0014974227615283432
+    },
+    {
+      "feature": "lag_28",
+      "feature_value": 1.0,
+      "shap_value": -0.0006726023214532604
+    },
+    {
+      "feature": "rolling_mean_7",
+      "feature_value": 1.0,
+      "shap_value": -0.1012300424981228
+    },
+    {
+      "feature": "rolling_mean_14",
+      "feature_value": 1.3571428571428572,
+      "shap_value": -0.1581992749504663
+    },
+    {
+      "feature": "rolling_mean_28",
+      "feature_value": 1.1785714285714286,
+      "shap_value": -0.13161988377578215
+    },
+    {
+      "feature": "rolling_std_7",
+      "feature_value": 0.9258200997725514,
+      "shap_value": 0.013796534234407656
+    },
+    {
+      "feature": "rolling_std_28",
+      "feature_value": 0.8474150369789052,
+      "shap_value": -0.07293216213096702
+    },
+    {
+      "feature": "nonzero_rate_28",
+      "feature_value": 0.8214285714285714,
+      "shap_value": 0.016090064311587625
+    },
+    {
+      "feature": "step",
+      "feature_value": 22.0,
+      "shap_value": 0.020266428182643532
+    },
+    {
+      "feature": "wday",
+      "feature_value": 1.0,
+      "shap_value": -0.06816751703782413
+    },
+    {
+      "feature": "month",
+      "feature_value": 10.0,
+      "shap_value": -0.010361936475732842
+    },
+    {
+      "feature": "is_weekend",
+      "feature_value": 0.0,
+      "shap_value": -0.00044331860387941457
+    },
+    {
+      "feature": "week_sin",
+      "feature_value": 0.0,
+      "shap_value": 0.0025922014202028588
+    },
+    {
+      "feature": "week_cos",
+      "feature_value": 1.0,
+      "shap_value": -0.0001833737136593054
+    },
+    {
+      "feature": "year_sin",
+      "feature_value": -0.9785481345802031,
+      "shap_value": 0.014175916822468099
+    },
+    {
+      "feature": "year_cos",
+      "feature_value": 0.20601832032517084,
+      "shap_value": 0.014500126421347187
+    },
+    {
+      "feature": "is_holiday_event",
+      "feature_value": 1.0,
+      "shap_value": -0.028195306564571008
+    },
+    {
+      "feature": "snap_state_day",
+      "feature_value": 0.0,
+      "shap_value": -0.008103430647667728
+    },
+    {
+      "feature": "promo_snap_foods",
+      "feature_value": 0.0,
+      "shap_value": -0.004256364451845289
+    },
+    {
+      "feature": "sell_price",
+      "feature_value": 4.97,
+      "shap_value": -0.018073453867927525
+    },
+    {
+      "feature": "price_discount_pct",
+      "feature_value": 0.0,
+      "shap_value": -0.0016742141105959066
+    },
+    {
+      "feature": "is_price_markdown",
+      "feature_value": 0.0,
+      "shap_value": 0.0
+    },
+    {
+      "feature": "cat_code",
+      "feature_value": 2.0,
+      "shap_value": 8.745863713933695e-05
+    },
+    {
+      "feature": "store_code",
+      "feature_value": 2.0,
+      "shap_value": 0.031775166734899905
+    },
+    {
+      "feature": "regime_code",
+      "feature_value": 2.0,
+      "shap_value": -0.06684597805305106
+    },
+    {
+      "feature": "lag_7",
+      "feature_value": 3.0,
+      "shap_value": -0.01749926051912941
+    },
+    {
+      "feature": "lag_14",
+      "feature_value": 0.0,
+      "shap_value": 0.0037973578073619
+    },
+    {
+      "feature": "lag_21",
+      "feature_value": 1.0,
+      "shap_value": -0.0007750465703328038
+    },
+    {
+      "feature": "lag_28",
+      "feature_value": 0.0,
+      "shap_value": 0.004814801019157443
+    },
+    {
+      "feature": "rolling_mean_7",
+      "feature_value": 0.7142857142857143,
+      "shap_value": -0.1329224751641026
+    },
+    {
+      "feature": "rolling_mean_14",
+      "feature_value": 1.2142857142857142,
+      "shap_value": -0.14444582631918426
+    },
+    {
+      "feature": "rolling_mean_28",
+      "feature_value": 1.1428571428571428,
+      "shap_value": -0.13184523067117182
+    },
+    {
+      "feature": "rolling_std_7",
+      "feature_value": 1.0301575072754257,
+      "shap_value": 0.02207725520291131
+    },
+    {
+      "feature": "rolling_std_28",
+      "feature_value": 1.3286482312670198,
+      "shap_value": 0.01861059435377659
+    },
+    {
+      "feature": "nonzero_rate_28",
+      "feature_value": 0.5357142857142857,
+      "shap_value": -0.010716084086900243
+    },
+    {
+      "feature": "step",
+      "feature_value": 4.0,
+      "shap_value": -0.024036952627346255
+    },
+    {
+      "feature": "wday",
+      "feature_value": 4.0,
+      "shap_value": -0.06997393520225491
+    },
+    {
+      "feature": "month",
+      "feature_value": 8.0,
+      "shap_value": -0.004945275052549238
+    },
+    {
+      "feature": "is_weekend",
+      "feature_value": 0.0,
+      "shap_value": -0.00044331860387941457
+    },
+    {
+      "feature": "week_sin",
+      "feature_value": 0.43388373911755823,
+      "shap_value": -0.023607998223860685
+    },
+    {
+      "feature": "week_cos",
+      "feature_value": -0.900968867902419,
+      "shap_value": 0.007932241768263971
+    },
+    {
+      "feature": "year_sin",
+      "feature_value": -0.8247650844733614,
+      "shap_value": -0.004257182977349102
+    },
+    {
+      "feature": "year_cos",
+      "feature_value": -0.5654755126737576,
+      "shap_value": -0.004461573182694137
+    },
+    {
+      "feature": "is_holiday_event",
+      "feature_value": 0.0,
+      "shap_value": 0.007120885644938913
+    },
+    {
+      "feature": "snap_state_day",
+      "feature_value": 0.0,
+      "shap_value": -0.006013527513664913
+    },
+    {
+      "feature": "promo_snap_foods",
+      "feature_value": 0.0,
+      "shap_value": -0.002047031782501026
+    },
+    {
+      "feature": "sell_price",
+      "feature_value": 0.68,
+      "shap_value": 0.05246941066526655
+    },
+    {
+      "feature": "price_discount_pct",
+      "feature_value": 2.86,
+      "shap_value": -0.004826643405615872
+    },
+    {
+      "feature": "is_price_markdown",
+      "feature_value": 0.0,
+      "shap_value": 0.0
+    },
+    {
+      "feature": "cat_code",
+      "feature_value": 2.0,
+      "shap_value": -0.0008518666337486262
+    },
+    {
+      "feature": "store_code",
+      "feature_value": 6.0,
+      "shap_value": -0.050279384389545066
+    },
+    {
+      "feature": "regime_code",
+      "feature_value": 3.0,
+      "shap_value": -0.028296828228107945
+    },
+    {
+      "feature": "lag_7",
+      "feature_value": 3.0,
+      "shap_value": -9.450242308893491e-05
+    },
+    {
+      "feature": "lag_14",
+      "feature_value": 2.0,
+      "shap_value": -0.0006719377828994208
+    },
+    {
+      "feature": "lag_21",
+      "feature_value": 2.0,
+      "shap_value": -0.001072979849866245
+    },
+    {
+      "feature": "lag_28",
+      "feature_value": 5.0,
+      "shap_value": 0.002248120352480819
+    },
+    {
+      "feature": "rolling_mean_7",
+      "feature_value": 3.0,
+      "shap_value": 0.07980644880220276
+    },
+    {
+      "feature": "rolling_mean_14",
+      "feature_value": 3.0,
+      "shap_value": 0.07729540620845496
+    },
+    {
+      "feature": "rolling_mean_28",
+      "feature_value": 3.0714285714285716,
+      "shap_value": 0.26292264473981447
+    },
+    {
+      "feature": "rolling_std_7",
+      "feature_value": 0.7559289460184544,
+      "shap_value": 0.019311292599362342
+    },
+    {
+      "feature": "rolling_std_28",
+      "feature_value": 1.751092953161609,
+      "shap_value": 0.005467218307323367
+    },
+    {
+      "feature": "nonzero_rate_28",
+      "feature_value": 0.9642857142857143,
+      "shap_value": -0.0069875201125894435
+    },
+    {
+      "feature": "step",
+      "feature_value": 8.0,
+      "shap_value": -0.013168148597227699
+    },
+    {
+      "feature": "wday",
+      "feature_value": 1.0,
+      "shap_value": -0.08909022398336397
+    },
+    {
+      "feature": "month",
+      "feature_value": 10.0,
+      "shap_value": -0.004241745071559287
+    },
+    {
+      "feature": "is_weekend",
+      "feature_value": 0.0,
+      "shap_value": -0.0018017210380414108
+    },
+    {
+      "feature": "week_sin",
+      "feature_value": 0.0,
+      "shap_value": 0.01948996364422569
+    },
+    {
+      "feature": "week_cos",
+      "feature_value": 1.0,
+      "shap_value": -0.004750670839509326
+    },
+    {
+      "feature": "year_sin",
+      "feature_value": -0.9084917035725082,
+      "shap_value": 0.002560075341847919
+    },
+    {
+      "feature": "year_cos",
+      "feature_value": 0.41790288888678667,
+      "shap_value": 0.0015920535668774542
+    },
+    {
+      "feature": "is_holiday_event",
+      "feature_value": 0.0,
+      "shap_value": 0.004110948690794146
+    },
+    {
+      "feature": "snap_state_day",
+      "feature_value": 0.0,
+      "shap_value": -0.009934499783750368
+    },
+    {
+      "feature": "promo_snap_foods",
+      "feature_value": 0.0,
+      "shap_value": -0.005430346654538233
+    },
+    {
+      "feature": "sell_price",
+      "feature_value": 7.88,
+      "shap_value": -0.021960924840972357
+    },
+    {
+      "feature": "price_discount_pct",
+      "feature_value": 0.0,
+      "shap_value": 0.00021655535040377008
+    },
+    {
+      "feature": "is_price_markdown",
+      "feature_value": 0.0,
+      "shap_value": 0.0
+    },
+    {
+      "feature": "cat_code",
+      "feature_value": 2.0,
+      "shap_value": 0.0020050612901165773
+    },
+    {
+      "feature": "store_code",
+      "feature_value": 5.0,
+      "shap_value": -0.0074525000790389645
+    },
+    {
+      "feature": "regime_code",
+      "feature_value": 4.0,
+      "shap_value": 0.10167942911083634
+    },
+    {
+      "feature": "lag_7",
+      "feature_value": 1.0,
+      "shap_value": 0.002319703375897176
+    },
+    {
+      "feature": "lag_14",
+      "feature_value": 1.0,
+      "shap_value": 0.0031400059765604527
+    },
+    {
+      "feature": "lag_21",
+      "feature_value": 4.0,
+      "shap_value": -0.0021960970258960047
+    },
+    {
+      "feature": "lag_28",
+      "feature_value": 0.0,
+      "shap_value": -0.00018871806458202443
+    },
+    {
+      "feature": "rolling_mean_7",
+      "feature_value": 1.1428571428571428,
+      "shap_value": -0.08610780179619391
+    },
+    {
+      "feature": "rolling_mean_14",
+      "feature_value": 1.2142857142857142,
+      "shap_value": -0.14763064405400625
+    },
+    {
+      "feature": "rolling_mean_28",
+      "feature_value": 1.0,
+      "shap_value": -0.24868237728329737
+    },
+    {
+      "feature": "rolling_std_7",
+      "feature_value": 1.3552618543578767,
+      "shap_value": 0.03890445304911929
+    },
+    {
+      "feature": "rolling_std_28",
+      "feature_value": 1.2535663410560174,
+      "shap_value": 0.01237523658323383
+    },
+    {
+      "feature": "nonzero_rate_28",
+      "feature_value": 0.5357142857142857,
+      "shap_value": -0.018386494799970662
+    },
+    {
+      "feature": "step",
+      "feature_value": 2.0,
+      "shap_value": -0.03065907085517124
+    },
+    {
+      "feature": "wday",
+      "feature_value": 2.0,
+      "shap_value": -0.0730686043967942
+    },
+    {
+      "feature": "month",
+      "feature_value": 11.0,
+      "shap_value": -0.01441164393749943
+    },
+    {
+      "feature": "is_weekend",
+      "feature_value": 0.0,
+      "shap_value": -0.00044331860387941457
+    },
+    {
+      "feature": "week_sin",
+      "feature_value": 0.7818314824680298,
+      "shap_value": -0.019841337432129447
+    },
+    {
+      "feature": "week_cos",
+      "feature_value": 0.6234898018587336,
+      "shap_value": -0.0013951177477174487
+    },
+    {
+      "feature": "year_sin",
+      "feature_value": -0.6772399381909491,
+      "shap_value": -0.005603740520603203
+    },
+    {
+      "feature": "year_cos",
+      "feature_value": 0.7357622347736527,
+      "shap_value": 0.007999751596240298
+    },
+    {
+      "feature": "is_holiday_event",
+      "feature_value": 0.0,
+      "shap_value": 0.006266854757242316
+    },
+    {
+      "feature": "snap_state_day",
+      "feature_value": 0.0,
+      "shap_value": -0.008239906763435438
+    },
+    {
+      "feature": "promo_snap_foods",
+      "feature_value": 0.0,
+      "shap_value": -0.004209312160129158
+    },
+    {
+      "feature": "sell_price",
+      "feature_value": 0.97,
+      "shap_value": 0.00843548551420693
+    },
+    {
+      "feature": "price_discount_pct",
+      "feature_value": 0.0,
+      "shap_value": -0.00013247720806202888
+    },
+    {
+      "feature": "is_price_markdown",
+      "feature_value": 0.0,
+      "shap_value": 0.0
+    },
+    {
+      "feature": "cat_code",
+      "feature_value": 2.0,
+      "shap_value": 0.0017605826296446035
+    },
+    {
+      "feature": "store_code",
+      "feature_value": 3.0,
+      "shap_value": 0.0172161515173107
+    },
+    {
+      "feature": "regime_code",
+      "feature_value": 3.0,
+      "shap_value": -0.021933779668193935
+    },
+    {
+      "feature": "lag_7",
+      "feature_value": 3.0,
+      "shap_value": -0.0073982194812122265
+    },
+    {
+      "feature": "lag_14",
+      "feature_value": 0.0,
+      "shap_value": 0.004525049557684193
+    },
+    {
+      "feature": "lag_21",
+      "feature_value": 2.0,
+      "shap_value": -0.001839727695826149
+    },
+    {
+      "feature": "lag_28",
+      "feature_value": 2.0,
+      "shap_value": 0.003410259946155085
+    },
+    {
+      "feature": "rolling_mean_7",
+      "feature_value": 1.5714285714285714,
+      "shap_value": -0.056264541182068965
+    },
+    {
+      "feature": "rolling_mean_14",
+      "feature_value": 1.5714285714285714,
+      "shap_value": -0.1366304892588701
+    },
+    {
+      "feature": "rolling_mean_28",
+      "feature_value": 1.8214285714285714,
+      "shap_value": 0.06621631089727556
+    },
+    {
+      "feature": "rolling_std_7",
+      "feature_value": 0.7284313590846835,
+      "shap_value": 0.017263803303273394
+    },
+    {
+      "feature": "rolling_std_28",
+      "feature_value": 1.6486698410833989,
+      "shap_value": 0.04819360004801105
+    },
+    {
+      "feature": "nonzero_rate_28",
+      "feature_value": 0.7857142857142857,
+      "shap_value": -0.00541682495467771
+    },
+    {
+      "feature": "step",
+      "feature_value": 22.0,
+      "shap_value": 0.021125818543685844
+    },
+    {
+      "feature": "wday",
+      "feature_value": 1.0,
+      "shap_value": -0.08489365608929594
+    },
+    {
+      "feature": "month",
+      "feature_value": 3.0,
+      "shap_value": -0.0033187430309326643
+    },
+    {
+      "feature": "is_weekend",
+      "feature_value": 0.0,
+      "shap_value": -0.00044331860387941457
+    },
+    {
+      "feature": "week_sin",
+      "feature_value": 0.0,
+      "shap_value": 0.022814067987236893
+    },
+    {
+      "feature": "week_cos",
+      "feature_value": 1.0,
+      "shap_value": -0.009503575202683849
+    },
+    {
+      "feature": "year_sin",
+      "feature_value": 0.9992088560679753,
+      "shap_value": 0.0003969591773725753
+    },
+    {
+      "feature": "year_cos",
+      "feature_value": 0.03977011384605572,
+      "shap_value": -0.0004628608789816369
+    },
+    {
+      "feature": "is_holiday_event",
+      "feature_value": 0.0,
+      "shap_value": 0.005374649375873088
+    },
+    {
+      "feature": "snap_state_day",
+      "feature_value": 0.0,
+      "shap_value": -0.007316387014990785
+    },
+    {
+      "feature": "promo_snap_foods",
+      "feature_value": 0.0,
+      "shap_value": -0.005004924496396144
+    },
+    {
+      "feature": "sell_price",
+      "feature_value": 1.88,
+      "shap_value": 0.016836335225689572
+    },
+    {
+      "feature": "price_discount_pct",
+      "feature_value": 0.0,
+      "shap_value": 0.000674281267887898
+    },
+    {
+      "feature": "is_price_markdown",
+      "feature_value": 0.0,
+      "shap_value": 0.0
+    },
+    {
+      "feature": "cat_code",
+      "feature_value": 3.0,
+      "shap_value": 0.0007191375307563265
+    },
+    {
+      "feature": "store_code",
+      "feature_value": 5.0,
+      "shap_value": -0.0087019047833965
+    },
+    {
+      "feature": "regime_code",
+      "feature_value": 4.0,
+      "shap_value": 0.12410987607765712
+    },
+    {
+      "feature": "lag_7",
+      "feature_value": 3.0,
+      "shap_value": -0.0047732940046681304
+    },
+    {
+      "feature": "lag_14",
+      "feature_value": 6.0,
+      "shap_value": -0.008457361237459654
+    },
+    {
+      "feature": "lag_21",
+      "feature_value": 1.0,
+      "shap_value": -0.0031741417826726694
+    },
+    {
+      "feature": "lag_28",
+      "feature_value": 7.0,
+      "shap_value": -0.005250775490199187
+    },
+    {
+      "feature": "rolling_mean_7",
+      "feature_value": 7.142857142857143,
+      "shap_value": 0.21367295401350683
+    },
+    {
+      "feature": "rolling_mean_14",
+      "feature_value": 5.785714285714286,
+      "shap_value": 0.1734153131270313
+    },
+    {
+      "feature": "rolling_mean_28",
+      "feature_value": 5.464285714285714,
+      "shap_value": 0.5419229087331112
+    },
+    {
+      "feature": "rolling_std_7",
+      "feature_value": 6.151157183317425,
+      "shap_value": 0.029329861952929723
+    },
+    {
+      "feature": "rolling_std_28",
+      "feature_value": 4.238279155987915,
+      "shap_value": 0.09204242173778436
+    },
+    {
+      "feature": "nonzero_rate_28",
+      "feature_value": 0.9642857142857143,
+      "shap_value": -0.006525372566487502
+    },
+    {
+      "feature": "step",
+      "feature_value": 26.0,
+      "shap_value": 0.004799205159330077
+    },
+    {
+      "feature": "wday",
+      "feature_value": 5.0,
+      "shap_value": 0.0013261596444223084
+    },
+    {
+      "feature": "month",
+      "feature_value": 10.0,
+      "shap_value": -0.02261984531102806
+    },
+    {
+      "feature": "is_weekend",
+      "feature_value": 0.0,
+      "shap_value": -0.0015702669775960348
+    },
+    {
+      "feature": "week_sin",
+      "feature_value": -0.433883739117558,
+      "shap_value": 0.022138063837710498
+    },
+    {
+      "feature": "week_cos",
+      "feature_value": -0.9009688679024191,
+      "shap_value": 0.001755621750628406
+    },
+    {
+      "feature": "year_sin",
+      "feature_value": -0.9666180104000972,
+      "shap_value": 0.0006173706023224534
+    },
+    {
+      "feature": "year_cos",
+      "feature_value": 0.2562218218071163,
+      "shap_value": -0.002881174778808956
+    },
+    {
+      "feature": "is_holiday_event",
+      "feature_value": 0.0,
+      "shap_value": 0.004057217869808812
+    },
+    {
+      "feature": "snap_state_day",
+      "feature_value": 0.0,
+      "shap_value": -0.013719725579013476
+    },
+    {
+      "feature": "promo_snap_foods",
+      "feature_value": 0.0,
+      "shap_value": -0.0023329908671178663
+    },
+    {
+      "feature": "sell_price",
+      "feature_value": 0.97,
+      "shap_value": 0.00824132615719092
+    },
+    {
+      "feature": "price_discount_pct",
+      "feature_value": 0.0,
+      "shap_value": -0.0024590162100572507
+    },
+    {
+      "feature": "is_price_markdown",
+      "feature_value": 0.0,
+      "shap_value": 0.0
+    },
+    {
+      "feature": "cat_code",
+      "feature_value": 3.0,
+      "shap_value": 0.006862930606405436
+    },
+    {
+      "feature": "store_code",
+      "feature_value": 1.0,
+      "shap_value": 0.005194726176070757
+    },
+    {
+      "feature": "regime_code",
+      "feature_value": 3.0,
+      "shap_value": -0.04578120157076627
+    },
+    {
+      "feature": "lag_7",
+      "feature_value": 0.0,
+      "shap_value": 0.005794356426249873
+    },
+    {
+      "feature": "lag_14",
+      "feature_value": 0.0,
+      "shap_value": 0.005999421951837177
+    },
+    {
+      "feature": "lag_21",
+      "feature_value": 0.0,
+      "shap_value": 0.0014887078305138028
+    },
+    {
+      "feature": "lag_28",
+      "feature_value": 0.0,
+      "shap_value": 0.0006532079159037754
+    },
+    {
+      "feature": "rolling_mean_7",
+      "feature_value": 1.1428571428571428,
+      "shap_value": 0.06060559140173532
+    },
+    {
+      "feature": "rolling_mean_14",
+      "feature_value": 0.5714285714285714,
+      "shap_value": -0.21229334610669867
+    },
+    {
+      "feature": "rolling_mean_28",
+      "feature_value": 0.2857142857142857,
+      "shap_value": -0.9267033062257156
+    },
+    {
+      "feature": "rolling_std_7",
+      "feature_value": 2.099562636671296,
+      "shap_value": 0.08385288091488997
+    },
+    {
+      "feature": "rolling_std_28",
+      "feature_value": 1.1605769149479945,
+      "shap_value": 0.08590582556985543
+    },
+    {
+      "feature": "nonzero_rate_28",
+      "feature_value": 0.07142857142857142,
+      "shap_value": 0.49872581089231
+    },
+    {
+      "feature": "step",
+      "feature_value": 5.0,
+      "shap_value": -0.05885883335767699
+    },
+    {
+      "feature": "wday",
+      "feature_value": 5.0,
+      "shap_value": -0.014014905178502311
+    },
+    {
+      "feature": "month",
+      "feature_value": 5.0,
+      "shap_value": -0.005544868820570184
+    },
+    {
+      "feature": "is_weekend",
+      "feature_value": 0.0,
+      "shap_value": -0.00013545846421278863
+    },
+    {
+      "feature": "week_sin",
+      "feature_value": -0.433883739117558,
+      "shap_value": 0.026350992214820755
+    },
+    {
+      "feature": "week_cos",
+      "feature_value": -0.9009688679024191,
+      "shap_value": 0.0015483199725910548
+    },
+    {
+      "feature": "year_sin",
+      "feature_value": 0.8073707443023492,
+      "shap_value": 0.000833727837420805
+    },
+    {
+      "feature": "year_cos",
+      "feature_value": -0.5900444739548627,
+      "shap_value": -0.00031864843720801474
+    },
+    {
+      "feature": "is_holiday_event",
+      "feature_value": 0.0,
+      "shap_value": 0.003211249092072282
+    },
+    {
+      "feature": "snap_state_day",
+      "feature_value": 1.0,
+      "shap_value": 0.017217614612211243
+    },
+    {
+      "feature": "promo_snap_foods",
+      "feature_value": 1.0,
+      "shap_value": 0.04152993550065513
+    },
+    {
+      "feature": "sell_price",
+      "feature_value": 1.98,
+      "shap_value": 0.03808316963039268
+    },
+    {
+      "feature": "price_discount_pct",
+      "feature_value": 0.0,
+      "shap_value": 0.0018680673556787358
+    },
+    {
+      "feature": "is_price_markdown",
+      "feature_value": 0.0,
+      "shap_value": 0.0
+    },
+    {
+      "feature": "cat_code",
+      "feature_value": 1.0,
+      "shap_value": 0.005209190388362791
+    },
+    {
+      "feature": "store_code",
+      "feature_value": 1.0,
+      "shap_value": 0.03819364771322158
+    },
+    {
+      "feature": "regime_code",
+      "feature_value": 3.0,
+      "shap_value": 0.021117182286612426
+    },
+    {
+      "feature": "lag_7",
+      "feature_value": 2.0,
+      "shap_value": 0.0033792956220929714
+    },
+    {
+      "feature": "lag_14",
+      "feature_value": 3.0,
+      "shap_value": 0.0014274973192325174
+    },
+    {
+      "feature": "lag_21",
+      "feature_value": 4.0,
+      "shap_value": -0.0018106631060341616
+    },
+    {
+      "feature": "lag_28",
+      "feature_value": 0.0,
+      "shap_value": 0.0007086000433918581
+    },
+    {
+      "feature": "rolling_mean_7",
+      "feature_value": 1.7142857142857142,
+      "shap_value": 0.019545898214476266
+    },
+    {
+      "feature": "rolling_mean_14",
+      "feature_value": 1.5,
+      "shap_value": -0.14996511220631237
+    },
+    {
+      "feature": "rolling_mean_28",
+      "feature_value": 1.6428571428571428,
+      "shap_value": 0.02043750634903381
+    },
+    {
+      "feature": "rolling_std_7",
+      "feature_value": 0.6998542122237652,
+      "shap_value": 0.03932680343265201
+    },
+    {
+      "feature": "rolling_std_28",
+      "feature_value": 1.2876968840942817,
+      "shap_value": 0.015091910500146204
+    },
+    {
+      "feature": "nonzero_rate_28",
+      "feature_value": 0.8214285714285714,
+      "shap_value": 0.004073771014615278
+    },
+    {
+      "feature": "step",
+      "feature_value": 14.0,
+      "shap_value": 0.002599609070649394
+    },
+    {
+      "feature": "wday",
+      "feature_value": 7.0,
+      "shap_value": 0.16078275293967384
+    },
+    {
+      "feature": "month",
+      "feature_value": 11.0,
+      "shap_value": -0.04440955559665069
+    },
+    {
+      "feature": "is_weekend",
+      "feature_value": 1.0,
+      "shap_value": 0.0011082965096985363
+    },
+    {
+      "feature": "week_sin",
+      "feature_value": -0.7818314824680299,
+      "shap_value": 0.018269704760765056
+    },
+    {
+      "feature": "week_cos",
+      "feature_value": 0.6234898018587334,
+      "shap_value": -0.0012633588627109786
+    },
+    {
+      "feature": "year_sin",
+      "feature_value": -0.5120551783114646,
+      "shap_value": -0.00809648885432795
+    },
+    {
+      "feature": "year_cos",
+      "feature_value": 0.8589525565270845,
+      "shap_value": 0.004510953349718059
+    },
+    {
+      "feature": "is_holiday_event",
+      "feature_value": 0.0,
+      "shap_value": 0.005844774789417385
+    },
+    {
+      "feature": "snap_state_day",
+      "feature_value": 0.0,
+      "shap_value": -0.007194427402691102
+    },
+    {
+      "feature": "promo_snap_foods",
+      "feature_value": 0.0,
+      "shap_value": -0.004495136376093837
+    },
+    {
+      "feature": "sell_price",
+      "feature_value": 9.97,
+      "shap_value": -0.023346667387017385
+    },
+    {
+      "feature": "price_discount_pct",
+      "feature_value": 0.0,
+      "shap_value": -0.003031928863729482
+    },
+    {
+      "feature": "is_price_markdown",
+      "feature_value": 0.0,
+      "shap_value": 0.0
+    },
+    {
+      "feature": "cat_code",
+      "feature_value": 3.0,
+      "shap_value": -0.0014074421893463258
+    },
+    {
+      "feature": "store_code",
+      "feature_value": 4.0,
+      "shap_value": 0.012367426301733864
+    },
+    {
+      "feature": "regime_code",
+      "feature_value": 3.0,
+      "shap_value": -0.036823155152324184
+    },
+    {
+      "feature": "lag_7",
+      "feature_value": 0.0,
+      "shap_value": 0.0032105488197504087
+    },
+    {
+      "feature": "lag_14",
+      "feature_value": 1.0,
+      "shap_value": 0.0008328792189097242
+    },
+    {
+      "feature": "lag_21",
+      "feature_value": 0.0,
+      "shap_value": 0.003836264329958098
+    },
+    {
+      "feature": "lag_28",
+      "feature_value": 0.0,
+      "shap_value": 0.015867598722058857
+    },
+    {
+      "feature": "rolling_mean_7",
+      "feature_value": 0.42857142857142855,
+      "shap_value": -0.04494291702885648
+    },
+    {
+      "feature": "rolling_mean_14",
+      "feature_value": 0.2857142857142857,
+      "shap_value": -0.25964583526157914
+    },
+    {
+      "feature": "rolling_mean_28",
+      "feature_value": 0.21428571428571427,
+      "shap_value": -0.9633711905821605
+    },
+    {
+      "feature": "rolling_std_7",
+      "feature_value": 0.7284313590846835,
+      "shap_value": 0.03720138293410534
+    },
+    {
+      "feature": "rolling_std_28",
+      "feature_value": 0.48968961431436037,
+      "shap_value": -0.1384883226551996
+    },
+    {
+      "feature": "nonzero_rate_28",
+      "feature_value": 0.17857142857142858,
+      "shap_value": 0.1592310408140411
+    },
+    {
+      "feature": "step",
+      "feature_value": 8.0,
+      "shap_value": -0.03399910158058242
+    },
+    {
+      "feature": "wday",
+      "feature_value": 1.0,
+      "shap_value": -0.061797480703073886
+    },
+    {
+      "feature": "month",
+      "feature_value": 1.0,
+      "shap_value": 0.03797536218089005
+    },
+    {
+      "feature": "is_weekend",
+      "feature_value": 0.0,
+      "shap_value": -0.00013545846421278863
+    },
+    {
+      "feature": "week_sin",
+      "feature_value": 0.0,
+      "shap_value": 0.03340890551744799
+    },
+    {
+      "feature": "week_cos",
+      "feature_value": 1.0,
+      "shap_value": 0.0020409570850596407
+    },
+    {
+      "feature": "year_sin",
+      "feature_value": 0.3047192331091634,
+      "shap_value": -0.0025986666177475735
+    },
+    {
+      "feature": "year_cos",
+      "feature_value": 0.9524422234305676,
+      "shap_value": 0.030924282515293906
+    },
+    {
+      "feature": "is_holiday_event",
+      "feature_value": 1.0,
+      "shap_value": -0.04682913635687703
+    },
+    {
+      "feature": "snap_state_day",
+      "feature_value": 0.0,
+      "shap_value": -0.00949284242064367
+    },
+    {
+      "feature": "promo_snap_foods",
+      "feature_value": 0.0,
+      "shap_value": -0.0057692161774564495
+    },
+    {
+      "feature": "sell_price",
+      "feature_value": 7.48,
+      "shap_value": -0.01956267251422192
+    },
+    {
+      "feature": "price_discount_pct",
+      "feature_value": 5.08,
+      "shap_value": -0.01937824830766396
+    },
+    {
+      "feature": "is_price_markdown",
+      "feature_value": 1.0,
+      "shap_value": 0.0
+    },
+    {
+      "feature": "cat_code",
+      "feature_value": 3.0,
+      "shap_value": 0.0008667624742280527
+    },
+    {
+      "feature": "store_code",
+      "feature_value": 1.0,
+      "shap_value": 0.05142278355068182
+    },
+    {
+      "feature": "regime_code",
+      "feature_value": 3.0,
+      "shap_value": 0.03292557982692801
+    }
+  ],
+  "fold_importance": [
+    {
+      "fold_id": "Fold_1",
+      "importance": {
+        "lag_7": 0.00691599492229658,
+        "lag_14": 0.008546013378197232,
+        "lag_21": 0.005977421532420016,
+        "lag_28": 0.002728790049739485,
+        "rolling_mean_7": 0.2026272794336758,
+        "rolling_mean_14": 0.14701706486789967,
+        "rolling_mean_28": 0.5529436641199698,
+        "rolling_std_7": 0.05001843182259818,
+        "rolling_std_28": 0.10031629089777554,
+        "nonzero_rate_28": 0.05166111630634397,
+        "step": 0.039928836562004605,
+        "wday": 0.08225834662613557,
+        "month": 0.017241793257172386,
+        "is_weekend": 0.0,
+        "week_sin": 0.028266861446105167,
+        "week_cos": 0.0029749174926467408,
+        "year_sin": 0.010141384445567933,
+        "year_cos": 0.02198807516020279,
+        "is_holiday_event": 0.014562743320087924,
+        "snap_state_day": 0.013095071208509088,
+        "promo_snap_foods": 0.010673672539044407,
+        "sell_price": 0.041387635606066196,
+        "price_discount_pct": 0.009370990212650044,
+        "is_price_markdown": 0.0,
+        "cat_code": 0.0043139518400193925,
+        "store_code": 0.028349451358560672,
+        "regime_code": 0.11278183866485816
+      }
+    },
+    {
+      "fold_id": "Fold_2",
+      "importance": {
+        "lag_7": 0.008038257750778537,
+        "lag_14": 0.006038517639260936,
+        "lag_21": 0.008949979023256385,
+        "lag_28": 0.003510110050948275,
+        "rolling_mean_7": 0.1844680703243503,
+        "rolling_mean_14": 0.16777811964517828,
+        "rolling_mean_28": 0.5200318384749018,
+        "rolling_std_7": 0.05689536016439022,
+        "rolling_std_28": 0.09989875582450543,
+        "nonzero_rate_28": 0.05244438355763812,
+        "step": 0.03998000254944137,
+        "wday": 0.08676810851874357,
+        "month": 0.02106385116385872,
+        "is_weekend": 0.0,
+        "week_sin": 0.028870540949271106,
+        "week_cos": 0.002071858073851095,
+        "year_sin": 0.00866776136546622,
+        "year_cos": 0.016380125833385495,
+        "is_holiday_event": 0.010528337387056216,
+        "snap_state_day": 0.012239312046741287,
+        "promo_snap_foods": 0.011425774234906007,
+        "sell_price": 0.03668272137073004,
+        "price_discount_pct": 0.007308057179053236,
+        "is_price_markdown": 0.0,
+        "cat_code": 0.0037759795948151768,
+        "store_code": 0.028175818202972387,
+        "regime_code": 0.11167126942970117
+      }
+    },
+    {
+      "fold_id": "Fold_3",
+      "importance": {
+        "lag_7": 0.005094261560392628,
+        "lag_14": 0.005612250832915342,
+        "lag_21": 0.003865920291960021,
+        "lag_28": 0.0043990999757281815,
+        "rolling_mean_7": 0.1722983119755425,
+        "rolling_mean_14": 0.1953103480761804,
+        "rolling_mean_28": 0.5643572571300233,
+        "rolling_std_7": 0.03828610216943978,
+        "rolling_std_28": 0.07914787002472308,
+        "nonzero_rate_28": 0.06570877482567085,
+        "step": 0.03354534918585264,
+        "wday": 0.09540194647201135,
+        "month": 0.02101943381389747,
+        "is_weekend": 0.0,
+        "week_sin": 0.02662448602596637,
+        "week_cos": 0.0014008885559324191,
+        "year_sin": 0.007229116903255949,
+        "year_cos": 0.016455037008760588,
+        "is_holiday_event": 0.011387243268399346,
+        "snap_state_day": 0.013285098240459956,
+        "promo_snap_foods": 0.009660677692041273,
+        "sell_price": 0.04005669415655749,
+        "price_discount_pct": 0.008193068911207689,
+        "is_price_markdown": 0.0,
+        "cat_code": 0.004968374836791023,
+        "store_code": 0.03348117320343303,
+        "regime_code": 0.1076105567783243
+      }
+    },
+    {
+      "fold_id": "Fold_4_Holdout",
+      "importance": {
+        "lag_7": 0.008886694075054288,
+        "lag_14": 0.01099152766115823,
+        "lag_21": 0.00562823575483424,
+        "lag_28": 0.003739232667810494,
+        "rolling_mean_7": 0.15137542508811874,
+        "rolling_mean_14": 0.21131156735291098,
+        "rolling_mean_28": 0.5210633318498528,
+        "rolling_std_7": 0.04838287583019896,
+        "rolling_std_28": 0.08688212422256703,
+        "nonzero_rate_28": 0.055220972997816274,
+        "step": 0.033616155475749886,
+        "wday": 0.08886675843666868,
+        "month": 0.01618657896264407,
+        "is_weekend": 0.0010813179307609796,
+        "week_sin": 0.02776231796599268,
+        "week_cos": 0.0030575917069283177,
+        "year_sin": 0.009652208154132202,
+        "year_cos": 0.01743712768130888,
+        "is_holiday_event": 0.012844951977259779,
+        "snap_state_day": 0.014266768826806503,
+        "promo_snap_foods": 0.008939038556441906,
+        "sell_price": 0.03545658112436848,
+        "price_discount_pct": 0.006933363778265587,
+        "is_price_markdown": 0.0,
+        "cat_code": 0.004950686893587623,
+        "store_code": 0.02947482800001584,
+        "regime_code": 0.10649581029917249
+      }
+    }
+  ],
+  "spearman_rank_corr_mean": 0.9851444851444852,
+  "top5_jaccard_mean": 0.8888888888888888,
+  "vif": {
+    "lag_7": 2.08470817350414,
+    "lag_14": 2.5028463964345997,
+    "lag_21": 2.9611425709446846,
+    "lag_28": 2.538787714847673,
+    "rolling_mean_7": 18.264871588855375,
+    "rolling_mean_14": 50.67588678686386,
+    "rolling_mean_28": 33.85015422908361
+  },
+  "group_importance_by_fold": {
+    "Fold_1": {
+      "Lịch sử tiêu thụ": 1.1287520673309164,
+      "Tầm nhìn": 0.039928836562004605,
+      "Lịch": 0.16287137842783062,
+      "Sự kiện": 0.03833148706764142,
+      "Giá": 0.05075862581871624,
+      "Danh mục": 0.1454452418634382
+    },
+    "Fold_2": {
+      "Lịch sử tiêu thụ": 1.108053392455208,
+      "Tầm nhìn": 0.03998000254944137,
+      "Lịch": 0.1638222459045762,
+      "Sự kiện": 0.03419342366870351,
+      "Giá": 0.043990778549783276,
+      "Danh mục": 0.14362306722748874
+    },
+    "Fold_3": {
+      "Lịch sử tiêu thụ": 1.134080196862576,
+      "Tầm nhìn": 0.03354534918585264,
+      "Lịch": 0.16813090877982415,
+      "Sự kiện": 0.03433301920090057,
+      "Giá": 0.04824976306776518,
+      "Danh mục": 0.14606010481854836
+    },
+    "Fold_4_Holdout": {
+      "Lịch sử tiêu thụ": 1.1034819875003221,
+      "Tầm nhìn": 0.033616155475749886,
+      "Lịch": 0.16404390083843579,
+      "Sự kiện": 0.03605075936050819,
+      "Giá": 0.04238994490263407,
+      "Danh mục": 0.14092132519277595
+    }
+  },
+  "group_spearman_rank_corr_mean": 0.980952380952381,
+  "note": "VIF cao ở biến trễ/trượt làm thứ hạng cá nhân thiếu ổn định; xem thêm mức nhóm."
+}

@@ -1,0 +1,197 @@
+{
+  "target_column": "units_sold",
+  "best_model_name": "LightGBM_Tweedie",
+  "feature_columns": [
+    "lag_7",
+    "lag_14",
+    "lag_21",
+    "lag_28",
+    "rolling_mean_7",
+    "rolling_mean_14",
+    "rolling_mean_28",
+    "rolling_std_7",
+    "rolling_std_28",
+    "nonzero_rate_28",
+    "step",
+    "wday",
+    "month",
+    "is_weekend",
+    "week_sin",
+    "week_cos",
+    "year_sin",
+    "year_cos",
+    "is_holiday_event",
+    "snap_state_day",
+    "promo_snap_foods",
+    "sell_price",
+    "price_discount_pct",
+    "is_price_markdown",
+    "cat_code",
+    "store_code",
+    "regime_code"
+  ],
+  "features": [
+    {
+      "name": "lag_7",
+      "label_vi": "Doanh số 7 ngày trước mốc dự báo",
+      "group": "Lịch sử tiêu thụ",
+      "unit": "sản phẩm"
+    },
+    {
+      "name": "lag_14",
+      "label_vi": "Doanh số 14 ngày trước mốc dự báo",
+      "group": "Lịch sử tiêu thụ",
+      "unit": "sản phẩm"
+    },
+    {
+      "name": "lag_21",
+      "label_vi": "Doanh số 21 ngày trước mốc dự báo",
+      "group": "Lịch sử tiêu thụ",
+      "unit": "sản phẩm"
+    },
+    {
+      "name": "lag_28",
+      "label_vi": "Doanh số 28 ngày trước mốc dự báo",
+      "group": "Lịch sử tiêu thụ",
+      "unit": "sản phẩm"
+    },
+    {
+      "name": "rolling_mean_7",
+      "label_vi": "Doanh số trung bình 7 ngày đã biết",
+      "group": "Lịch sử tiêu thụ",
+      "unit": "sản phẩm"
+    },
+    {
+      "name": "rolling_mean_14",
+      "label_vi": "Doanh số trung bình 14 ngày đã biết",
+      "group": "Lịch sử tiêu thụ",
+      "unit": "sản phẩm"
+    },
+    {
+      "name": "rolling_mean_28",
+      "label_vi": "Doanh số trung bình 28 ngày đã biết",
+      "group": "Lịch sử tiêu thụ",
+      "unit": "sản phẩm"
+    },
+    {
+      "name": "rolling_std_7",
+      "label_vi": "Độ biến động 7 ngày đã biết",
+      "group": "Lịch sử tiêu thụ",
+      "unit": "sản phẩm"
+    },
+    {
+      "name": "rolling_std_28",
+      "label_vi": "Độ biến động 28 ngày đã biết",
+      "group": "Lịch sử tiêu thụ",
+      "unit": "sản phẩm"
+    },
+    {
+      "name": "nonzero_rate_28",
+      "label_vi": "Tỷ lệ ngày có bán trong 28 ngày",
+      "group": "Lịch sử tiêu thụ",
+      "unit": ""
+    },
+    {
+      "name": "step",
+      "label_vi": "Số ngày từ mốc dự báo",
+      "group": "Tầm nhìn",
+      "unit": ""
+    },
+    {
+      "name": "wday",
+      "label_vi": "Thứ trong tuần của ngày cần dự báo",
+      "group": "Lịch",
+      "unit": ""
+    },
+    {
+      "name": "month",
+      "label_vi": "Tháng của ngày cần dự báo",
+      "group": "Lịch",
+      "unit": ""
+    },
+    {
+      "name": "is_weekend",
+      "label_vi": "Ngày cuối tuần",
+      "group": "Lịch",
+      "unit": ""
+    },
+    {
+      "name": "week_sin",
+      "label_vi": "Chu kỳ tuần dạng sin",
+      "group": "Lịch",
+      "unit": ""
+    },
+    {
+      "name": "week_cos",
+      "label_vi": "Chu kỳ tuần dạng cos",
+      "group": "Lịch",
+      "unit": ""
+    },
+    {
+      "name": "year_sin",
+      "label_vi": "Chu kỳ năm dạng sin",
+      "group": "Lịch",
+      "unit": ""
+    },
+    {
+      "name": "year_cos",
+      "label_vi": "Chu kỳ năm dạng cos",
+      "group": "Lịch",
+      "unit": ""
+    },
+    {
+      "name": "is_holiday_event",
+      "label_vi": "Ngày có sự kiện hoặc lễ",
+      "group": "Sự kiện",
+      "unit": ""
+    },
+    {
+      "name": "snap_state_day",
+      "label_vi": "Ngày trợ cấp SNAP tại bang",
+      "group": "Sự kiện",
+      "unit": ""
+    },
+    {
+      "name": "promo_snap_foods",
+      "label_vi": "SNAP áp dụng cho thực phẩm",
+      "group": "Sự kiện",
+      "unit": ""
+    },
+    {
+      "name": "sell_price",
+      "label_vi": "Giá bán đã biết tại mốc dự báo",
+      "group": "Giá",
+      "unit": ""
+    },
+    {
+      "name": "price_discount_pct",
+      "label_vi": "Tỷ lệ giảm giá đã biết",
+      "group": "Giá",
+      "unit": ""
+    },
+    {
+      "name": "is_price_markdown",
+      "label_vi": "Giá đã giảm tại mốc dự báo",
+      "group": "Giá",
+      "unit": ""
+    },
+    {
+      "name": "cat_code",
+      "label_vi": "Mã ngành hàng học trên tập huấn luyện",
+      "group": "Danh mục",
+      "unit": ""
+    },
+    {
+      "name": "store_code",
+      "label_vi": "Mã cửa hàng học trên tập huấn luyện",
+      "group": "Danh mục",
+      "unit": ""
+    },
+    {
+      "name": "regime_code",
+      "label_vi": "Nhóm nhu cầu học trên tập huấn luyện",
+      "group": "Danh mục",
+      "unit": ""
+    }
+  ]
+}

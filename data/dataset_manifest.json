@@ -1,0 +1,83 @@
+{
+  "project_code": "DATN_353_Ha_Quang_Du",
+  "dataset_name": "M5 Forecasting - Walmart Stratified Multi-Regime Retail Panel",
+  "academic_citation": "S. Makridakis, E. Spiliotis, and V. Assimakopoulos, 'M5 Accuracy Competition: Results, Findings, and Conclusions,' International Journal of Forecasting, vol. 38, no. 4, pp. 1346-1364, 2022. DOI: 10.1016/j.ijforecast.2021.11.013",
+  "raw_files_sha256": {
+    "calendar.csv": "d12b5914ef03e66649adf5dd9e996e6602251c22b7a6af8f1f7e3aa12f8860f5",
+    "sales_train_evaluation.csv": "4b4a47c44c38380d2a9168216fea8c9ff2f31b1ddb772f8a0995952a038b8aa0",
+    "sell_prices.csv": "9da3ad1f8b8ccacdbdc70612191dd375ec24a4ac6625c24b75b3bc60b0bed2ef"
+  },
+  "random_seed": 3532026,
+  "date_range": {
+    "start_date": "2013-05-27",
+    "end_date": "2016-05-22",
+    "num_days": 1092
+  },
+  "panel_shape": {
+    "total_rows": 131040,
+    "num_sku_store_series": 120,
+    "stores": [
+      "CA_1",
+      "CA_3",
+      "TX_1",
+      "TX_2",
+      "WI_1",
+      "WI_2"
+    ],
+    "states": [
+      "CA",
+      "TX",
+      "WI"
+    ],
+    "categories": {
+      "FOODS": 40,
+      "HOBBIES": 40,
+      "HOUSEHOLD": 40
+    },
+    "demand_regimes_syntetos_boylan": {
+      "Lumpy": 30,
+      "Intermittent": 30,
+      "Smooth": 30,
+      "Erratic": 30
+    }
+  },
+  "leakage_audit_guarantees": [
+    "Syntetos-Boylan ADI/CV^2 and sales volume eligibility computed strictly on pre-Fold1 training history (date <= 2016-01-31).",
+    "Complete 156-week price listing filter ensures non-missing catalog prices across the panel (disclosed as active-catalog selection filter; zero future sales leakage).",
+    "price_discount_pct uses causal cummax() reference price up to day t, zero future lookahead."
+  ],
+  "rolling_origin_folds": [
+    {
+      "fold_id": "Fold_1",
+      "train_end": "2016-01-31",
+      "test_start": "2016-02-01",
+      "test_end": "2016-02-28",
+      "horizon_days": 28,
+      "role": "rolling_validation"
+    },
+    {
+      "fold_id": "Fold_2",
+      "train_end": "2016-02-28",
+      "test_start": "2016-02-29",
+      "test_end": "2016-03-27",
+      "horizon_days": 28,
+      "role": "rolling_validation"
+    },
+    {
+      "fold_id": "Fold_3",
+      "train_end": "2016-03-27",
+      "test_start": "2016-03-28",
+      "test_end": "2016-04-24",
+      "horizon_days": 28,
+      "role": "rolling_validation"
+    },
+    {
+      "fold_id": "Fold_4_Holdout",
+      "train_end": "2016-04-24",
+      "test_start": "2016-04-25",
+      "test_end": "2016-05-22",
+      "horizon_days": 28,
+      "role": "final_holdout_test"
+    }
+  ]
+}
